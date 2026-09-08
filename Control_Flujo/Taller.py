@@ -20,9 +20,9 @@
     # range(n, 0, -1) empieza en n y termina antes de 0
     # El -1 indica que disminuye de uno en uno
 #Escribir el codigo
-#n = int(input("N: "))
-#for i in range(n, 0, -1):
-#    print(i)
+n = int(input("N: "))
+for i in range(n, 0, -1):
+    print(i)
 
 #Ejercicio 2 - Sumar pares del 2 al 100
 #Entender el problema
@@ -41,8 +41,108 @@
     # 2 indica que avanzamos de dos en dos
     # Usamos suma como acumulador
 #Escribir el codigo
-#suma = 0
-#for i in range(2, 101, 2):
-#    suma = suma + i
-#print(f"Suma: {suma}")
+suma = 0
+for i in range(2, 101, 2):
+    suma = suma + i
+print(f"Suma: {suma}")
+
+#Ejercicio 3 - Factorial de N
+#Entender el problema 
+    #Entrada: Leer el numero 
+    #Proceso: Multiplicar los numeros de 1 hasta n
+    #Salida: Mostrar el factorial
+#Bosquejar a mano
+    #numero = 5
+    #i = 1   1 * 1 = 1
+    #i = 2   1 * 2 = 2
+    #i = 3   2 * 3 = 6
+    #i = 4   6 * 4 = 24
+    #i = 5   24 * 5 = 120
+    #Salida: 5! = 120
+#Descubrir el patron 
+    #El valor lo debemos iniciar en 1 porque sino simpre nos va a dar 0 
+    #Usamos un for range(1, numero + 1) para recorrer el valor 
+#Escribir el codigo 
+numero = int(input("Ingrese un numero: "))
+fact = 1
+for i in range(1, numero + 1):
+    fact = fact * i
+print(f"{numero}! = {fact}")
+
+# Ejercicio 4 - Cuántos aprobaron, reprobaron y porcentaje 
+
+# Entender el problema
+    # Entrada: Leer n estudiantes y leer sus notas
+    # Proceso: Crear un contador para aprobados y otro para reprobados
+    #         Si la nota es mayor o igual a 7, sumar un aprobado
+    #         Si no, sumar un reprobado
+    #         Calcular el porcentaje de aprobación
+    # Salida: Mostrar aprobados, reprobados y porcentaje de aprobación
+
+# Bosquejar a mano
+    # n = 4
+    # aprobados = 0
+    # reprobados = 0
+    #
+    # nota = 8  -> aprobado = 1
+    # nota = 6  -> reprobado = 1
+    # nota = 10 -> aprobado = 2
+    # nota = 9  -> aprobado = 3
+    #
+    # Porcentaje de aprobación:
+    # (3 / 4) * 100 = 75%
+    #
+    # Salida:
+    # Aprobados: 3 de 4
+    # Reprobados: 1 de 4
+    # Porcentaje de aprobación: 75%
+
+# Descubrir el patron
+    # Creamos una condición para comparar la nota
+    # Si la nota es mayor o igual a 7, suma uno a aprobados
+    # Si no, suma uno a reprobados
+    # Para calcular el porcentaje:
+    # aprobados / n * 100
+
+# Escribir el codigo
+n = int(input("Ingrese la cantidad de estudiantes: "))
+aprobados = 0
+reprobados = 0
+for i in range(n):
+    nota = float(input(f"Ingrese la nota del {i + 1} estudiante: "))
+    if nota >= 7:
+        aprobados += 1
+    else:
+        reprobados += 1
+porcentaje = (aprobados / n) * 100
+print(f"Aprobados: {aprobados} de {n}")
+print(f"Reprobados: {reprobados} de {n}")
+print(f"Porcentaje de aprobación: {porcentaje:.2f}%")
+
+#Ejercicio 5 - Nota mas baja
+#Entender el problema
+    #Entrada: Leer n estudiantes y las notas 
+    #Proceso: Comparar notas y guardar la nota mas baja y actualizar si aparece una menor
+    #Salida: Mostrar la nota mas baja
+#Bosquejar a mano 
+    #n = 4
+    #menor = 0
+    #nota1 = 7   7 < menor     menor = 7
+    #nota2 = 8   8 < menor     menor = 8
+    #nota3 = 9   9 < menor     menor = 9
+    #nota4 = 6   6 < menor     menor = 9
+    #Salida: Nota maxima: 9
+
+#Descubrir el patron
+    #Guardar la nota mas baja o actualizar si aparece una menor
+    #Para recorrer los n estudiantes usamos for range(n)
+
+#Escribir el codigo 
+n = int(input("Ingrese la cantidad de estudiantes: "))
+menor = float("inf")
+for i in range(n):
+    nota = float(input(f"Ingrese nota {i + 1}: "))
+    if nota < menor :
+        menor = nota
+print(f"Nota Menor: {menor}")
 

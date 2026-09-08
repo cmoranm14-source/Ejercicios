@@ -18,15 +18,15 @@
     #El precio que pueden ingresar puede ser decimal float
     #Usamos operaciones matematicas para calcular el precio, iva y descuento
 #Escribir el codigo 
-#IVA = 0.15
-#ESCUENTO = 0.10
-#precio = float(input("Ingrese el precio: "))
-#descuento = precio * DESCUENTO
-#iva = precio * IVA
-#total = precio + iva - descuento
-#print(f"Descuento: ${descuento:.2f}")
-#print(f"Iva: ${iva:.2f}")
-#print(f"Precio Final: ${total:.2f}")
+IVA = 0.15
+DESCUENTO = 0.10
+precio = float(input("Ingrese el precio: "))
+descuento = precio * DESCUENTO
+iva = precio * IVA
+total = precio + iva - descuento
+print(f"Descuento: ${descuento:.2f}")
+print(f"Iva: ${iva:.2f}")
+print(f"Precio Final: ${total:.2f}")
 
 # Ejercicio 2 - Par o Impar y múltiplos
 
@@ -55,17 +55,17 @@
     # numero % 5 == 0 -> es múltiplo de 5
 
 # Escribir el codigo
-#numero = int(input("Ingrese el numero: "))
-#resultado = "Par" if numero % 2 == 0 else "Impar"
-#print(f"{numero} es {resultado}")
-#if numero % 3 == 0 and numero % 5 == 0:
-#    print(f"{numero} es múltiplo de 3 y de 5")
-#elif numero % 3 == 0:
-#    print(f"{numero} es múltiplo de 3")
-#elif numero % 5 == 0:
-#    print(f"{numero} es múltiplo de 5")
-#else:
-#    print(f"{numero} no es múltiplo de 3 ni de 5")
+numero = int(input("Ingrese el numero: "))
+resultado = "Par" if numero % 2 == 0 else "Impar"
+print(f"{numero} es {resultado}")
+if numero % 3 == 0 and numero % 5 == 0:
+    print(f"{numero} es múltiplo de 3 y de 5")
+elif numero % 3 == 0:
+    print(f"{numero} es múltiplo de 3")
+elif numero % 5 == 0:
+    print(f"{numero} es múltiplo de 5")
+else:
+    print(f"{numero} no es múltiplo de 3 ni de 5")
 
 # Ejercicio 3 - Convertir hora a segundos
 
@@ -93,13 +93,13 @@
     # segundos totales = horas * 3600 + minutos * 60 + segundos
 
 # Escribir el codigo
-#hora = input("Ingrese la hora (hh:mm:ss): ")
-#partes = hora.split(":")
-#horas = int(partes[0])
-#minutos = int(partes[1])
-#segundos = int(partes[2])
-#total = horas * 3600 + minutos * 60 + segundos
-#print(f"Segundos totales: {total}")
+hora = input("Ingrese la hora (hh:mm:ss): ")
+partes = hora.split(":")
+horas = int(partes[0])
+minutos = int(partes[1])
+segundos = int(partes[2])
+total = horas * 3600 + minutos * 60 + segundos
+print(f"Segundos totales: {total}")
 
 # Ejercicio 4 - Descomponer un monto en monedas
 

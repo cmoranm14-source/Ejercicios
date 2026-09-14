@@ -88,22 +88,18 @@ print(f"{numero}! = {fact}")
     # nota = 6  -> reprobado = 1
     # nota = 10 -> aprobado = 2
     # nota = 9  -> aprobado = 3
-    #
     # Porcentaje de aprobación:
     # (3 / 4) * 100 = 75%
-    #
     # Salida:
     # Aprobados: 3 de 4
     # Reprobados: 1 de 4
     # Porcentaje de aprobación: 75%
-
 # Descubrir el patron
     # Creamos una condición para comparar la nota
     # Si la nota es mayor o igual a 7, suma uno a aprobados
     # Si no, suma uno a reprobados
     # Para calcular el porcentaje:
     # aprobados / n * 100
-
 # Escribir el codigo
 n = int(input("Ingrese la cantidad de estudiantes: "))
 aprobados = 0
@@ -146,3 +142,32 @@ for i in range(n):
         menor = nota
 print(f"Nota Menor: {menor}")
 
+# Ejercicio 6 - ¿Es primo?
+# Entender el problema
+    # Entrada: No necesitamos leer un numero
+    # Proceso: Recorrer los numeros desde 2 hasta 100
+    #          Comprobar si cada numero es primo
+    #          Si es primo, agregarlo a la lista
+    # Salida: Mostrar todos los numeros primos
+# Bosquejar a mano
+    # Numeros primos entre 2 y 100:
+    # 2, 3, 5, 7, 11, 13, 17, 19, 23, 29,
+    # 31, 37, 41, 43, 47, 53, 59, 61, 67, 71,
+    # 73, 79, 83, 89, 97
+# Descubrir el patron
+    # Recorremos los numeros desde 2 hasta 100
+    # Para cada numero suponemos que es primo
+    # Comprobamos si tiene algun divisor
+    # Si encontramos un divisor, deja de ser primo
+    # Si sigue siendo primo, lo agregamos a la lista
+# Escribir el codigo
+primos = []
+for n in range(2, 101):
+    es_primo = True
+    for i in range(2, n // 2 + 1):
+        if n % i == 0:
+            es_primo = False
+            break
+    if es_primo:
+        primos.append(n)
+print(f"{primos}")

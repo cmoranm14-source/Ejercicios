@@ -1,5 +1,49 @@
-#Ejercicio 1 - Jerarquia de persona
+#EJERCICIO #1-JERARQUIA PERSONA ->PASAJERO/EMPLEADO
+#Modela una empresa aérea con Persona como clase base y Pasajero y Empleado como hijas. Cada hija añade su propio atributo y método.
 
+# 1) ENTENDER EL PROBLEMA
+
+# Entrada - que me dan
+# los datos de una persona mas los especificos
+
+# Proceso - que hago con eso
+# clase base con lo comun, hijas con lo especifico
+
+# Salida - que debo mostrar
+# presentacion adaptada a cada tipo
+# Ejemplo de entrada:
+# Pasajero Ana con reserva AB1
+# Salida esperada:
+# Pasajero Ana [reserva: AB1] · 500 millas
+
+
+# 2) BOSQUEJO A MANO
+
+# MOLDE (clase base Persona):
+# nombre, cedula
+
+# CLASE HIJA (Pasajero):
+# Hereda nombre y cedula de Persona.
+# Agrega codigo_reserva.
+# Metodo sumar_millas().
+
+# CLASE HIJA (Empleado):
+# Hereda nombre y cedula de Persona.
+# Agrega codigo_emp y salario.
+# Metodo aumentar_salario().
+
+
+# 3) DESCUBRIR EL PATRON
+
+# Este es el ejemplo canonico. Veras la misma estructura
+# en el proyecto de aerolinea del final.
+
+# Fijate que __str__ se sobrescribe en cada hija:
+# mismo nombre, comportamiento distinto.
+# Eso es polimorfismo.
+
+
+# 4) ESCRIBIR EL CODIGO
 class Persona:
     def __init__(self, nombre, cedula):
         self.nombre = nombre
@@ -48,7 +92,49 @@ e.aumentar_salario(10)
 p.presentarse()
 e.presentarse()
 
-#Ejercicio 2 - Polimorfismo
+#EJERCICIO #2)
+#POLIMORFISMO CON FIGURAS GEOMÉTRICAS
+#Clase base Figura con método area(). Clases hijas Rectangulo, Circulo, Triangulo que la implementan.
+
+# 1) ENTENDER EL PROBLEMA
+
+# Entrada - que me dan
+# figuras de distinta forma
+
+# Proceso - que hago con eso
+# una lista mixta de figuras
+
+# Salida - que debo mostrar
+# las areas de todas, con un mismo bucle
+# Ejemplo de entrada:
+# 3 figuras distintas
+# Salida esperada:
+# Areas: 15, 78.54, 6
+
+
+# 2) BOSQUEJO A MANO
+
+# figuras = [Rectangulo(5,3), Circulo(5), Triangulo(4,3)]
+
+# for f in figuras:
+#     print(f.area())
+
+# Resultado:
+# 15, 78.54, 6
+# Cada figura calcula su area de manera diferente.
+
+
+# 3) DESCUBRIR EL PATRON
+
+# El polimorfismo permite utilizar un mismo metodo
+# en diferentes clases, aunque cada una lo ejecute
+# de manera distinta.
+#
+# Todas las figuras tienen el metodo area(),
+# pero cada figura utiliza su propia formula.
+
+
+# 4) IMPLEMENTACION DEL CODIGO
 
 import math
 

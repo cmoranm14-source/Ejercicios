@@ -1,3 +1,33 @@
+# 1) ENTENDER EL PROBLEMA
+# Entrada - que me dan
+# acciones que realiza el usuario
+
+# Proceso - que hago con eso
+# guardar las acciones en una pila y eliminar la ultima cuando se deshace
+
+# Salida - que debo mostrar
+# mostrar las acciones realizadas y el historial actualizado
+# Ejemplo de entrada
+# hacer A, hacer B, deshacer
+# Salida esperada
+# Historial: [A]
+
+# 2) BOSQUEJO A MANO
+# Hacer accion A -> push A -> Pila: [A]
+# Hacer accion B -> push B -> Pila: [A, B]
+# Deshacer -> pop B -> Pila: [A]
+
+
+# 3) DESCUBRIR EL PATRON
+# Una pila trabaja con el principio LIFO:
+# el ultimo elemento en entrar es el primero en salir.
+# append() permite agregar una accion a la pila.
+# pop() permite eliminar la ultima accion agregada.
+# Por eso, al deshacer, se elimina la accion mas reciente.
+
+
+# 4) ESCRIBIR EL CODIGO
+
 from collections import deque
 
 historial = deque()

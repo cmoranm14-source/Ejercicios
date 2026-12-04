@@ -1,3 +1,44 @@
+#====================================================
+# EJERCICIO 4: FILA CON TICKETS NUMERADOS 
+#====================================================
+
+# ENTENDER EL PROBLEMA
+# ENTRADA:
+# Nombre del elemento y su nueva prioridad.
+#
+# PROCESO:
+# Buscar el elemento en todas las colas.
+# Eliminarlo de su prioridad anterior.
+# Agregarlo a la nueva prioridad.
+#
+# SALIDA:
+# Mostrar el resultado del cambio de prioridad.
+
+#====================================================
+# 2. BOSQUEJO A MANO
+#====================================================
+# Colas iniciales:
+# Prioridad 3: Luis
+# Prioridad 2: Beto
+# Prioridad 1: Ana, Diana
+#
+# Cambiar Ana de prioridad 1 a prioridad 3:
+#
+# Prioridad 3: Luis, Ana
+# Prioridad 2: Beto
+# Prioridad 1: Diana
+
+#====================================================
+# 3. DESCUBRIR EL PATRÓN
+#====================================================
+# enumerate() permite recorrer las colas.
+# remove() elimina el elemento de su cola anterior.
+# append() lo agrega al final de la nueva cola.
+# Así mantenemos el orden de llegada entre iguales.
+
+#====================================================
+# 4. ESCRIBIR EL CÓDIGO
+#====================================================
 from collections import deque
 
 cola = deque()

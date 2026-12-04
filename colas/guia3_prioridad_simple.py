@@ -1,3 +1,42 @@
+#====================================================
+# EJERCICIO 3: COLA DE PRIORIDAD SIMPLE 
+#====================================================
+
+# ENTENDER EL PROBLEMA
+# ENTRADA:
+# Elementos con nombre y nivel de prioridad.
+#
+# PROCESO:
+# Crear una cola (deque) para cada prioridad.
+# Atender primero la prioridad más alta.
+# Entre prioridades iguales, respetar llegada.
+#
+# SALIDA:
+# Mostrar el orden de atención.
+
+#====================================================
+# 2. BOSQUEJO A MANO
+#====================================================
+# Ana(1), Luis(3), Diana(1), Beto(2)
+#
+# Prioridad 3: Luis
+# Prioridad 2: Beto
+# Prioridad 1: Ana, Diana
+#
+# Orden: Luis, Beto, Ana, Diana
+
+#====================================================
+# 3. DESCUBRIR EL PATRÓN
+#====================================================
+# deque() crea una cola por prioridad.
+# append() agrega un elemento al final.
+# popleft() extrae el primero de la cola.
+# Recorremos las prioridades de mayor a menor.
+
+#====================================================
+# 4. ESCRIBIR EL CÓDIGO
+#====================================================
+
 from collections import deque
 
 class ColaPrioridad:
